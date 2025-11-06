@@ -1,3 +1,0 @@
-mutation sendChangeEmail($email: String!, $callbackUrl: String!) {
-  sendChangeEmail(email: $email, callbackUrl: $callbackUrl)
-}

@@ -1,9 +1,0 @@
-query serverConfig {
-  serverConfig {
-    version
-    baseUrl
-    name
-    features
-    type
-  }
-}
